@@ -13,7 +13,6 @@ init_session()
 conn = connect_database()
 create_user_table(conn)
 
-# Auto-load DATA/raw.csv if the records table does not exist or is empty (for Streamlit Cloud)
 try:
     total = count_records(conn)
 except Exception:
