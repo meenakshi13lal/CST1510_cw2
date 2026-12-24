@@ -20,7 +20,7 @@ except Exception:
     total = 0
 
 if total == 0:
-    csv_file = Path(_file_).parent / "DATA" / "raw.csv"
+    csv_file = Path(__file__).parent / "DATA" / "raw.csv"
     if csv_file.exists():
         load_csv(conn, csv_file)
 
