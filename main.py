@@ -1,17 +1,19 @@
-import streamlit as st
+import os
+import pandas as pd
+from app_model.db import get_connection
+from app_model.schema import create_tables  # (or check how load_data.py creates tables)
 
-from app_model.db import connect_database
-from app_model.schema import create_user_table
-from app_model.session import init_session, log_in, log_out
-from app_model.users import get_user, login_user, register_user
+conn = get_connection()
+create_tables(conn)
+try:
+    count = conn.execute("SELECT COUNT(*) FROM records").fetchone()[0]
+except Exception:
+    count = 0
 
-st.set_page_config(page_title="CST1510 Data App", layout="wide")
-init_session()
-
-conn = connect_database()
-create_user_table(conn)
-
-st.title("CST1510 Data App")
+if count == 0 and os.path.exists("DATA/raw.csv"):
+    df = pd.read_csv("DATA/raw.csv")
+    df.to_sql("records", conn, if_exists="replace", index=False)
+conn.close()
 
 if st.session_state["logged_in"]:
     st.success(f"You are logged in as {st.session_state['username']}.")
