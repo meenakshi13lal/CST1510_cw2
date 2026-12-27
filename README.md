@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://link-to-video) 
+[Demo Video](https://1drv.ms/v/c/00c5a01615123dd2/IQCM3cNQ7V_vTo_ykKvWYKz8Ad-b1OTGFnB6XPrGhtYT2KE?e=m256Rj) 
 
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
@@ -26,8 +26,8 @@ API Link: https://earthquake.usgs.gov/fdsnws/event/1/query
 - **Secure login** – registration and sign-in with bcrypt-hashed passwords
 - **SQLite database** – full CRUD using parameterised queries
 - **Data page** – filters, metrics and charts built with Streamlit
-- **AI chat page** – ask questions about the data using *(name the AI service)*
-- **External data** – fetched and loaded automatically from *(API / CSV / web)*
+- **AI chat page** – ask questions about the data using *Groq*
+- **External data** – fetched and loaded automatically from *API*
 
 ## Tech Stack
 
@@ -38,7 +38,7 @@ API Link: https://earthquake.usgs.gov/fdsnws/event/1/query
 | Database | SQLite |
 | Security | bcrypt, Streamlit secrets |
 | Data | pandas, requests |
-| AI | *(e.g. OpenAI / Gemini API)* |
+| AI |Groq API |
 
 ## Getting Started
 
@@ -113,7 +113,7 @@ To deploy on **Streamlit Community Cloud**:
 
 ## Author
 
-**Your Name** · Student ID · [GitHub](https://github.com/meenakshi13lal/CST1510_cw2)
+**Meenakshi Lal** · M01143395 · [GitHub](https://github.com/meenakshi13lal/CST1510_cw2)
 Built for **CST1510**, Middlesex University.
 
 ## Acknowledgements
